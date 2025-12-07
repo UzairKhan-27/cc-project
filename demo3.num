@@ -1,0 +1,7 @@
+let sum = 0;
+for i in seq(10 to 0 by -2) {
+    sum = sum + i;
+    print("Adding", i, "sum now", sum);
+} end
+print("Total sum:", sum);
+

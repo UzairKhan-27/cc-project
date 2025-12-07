@@ -1,0 +1,9 @@
+let a = 1;
+for i in seq(a to 10 by 2) {
+    if (i % 3 == 0) {
+        print(i);
+    } else {
+        print(i, i * 2);
+    }
+} end
+

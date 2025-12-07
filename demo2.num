@@ -1,0 +1,12 @@
+for i in seq(1 to 12) {
+    if (i % 2 == 0) {
+        if (i % 3 == 0) {
+            print(i, "divisible by 2 and 3");
+        } else {
+            print(i, "even");
+        }
+    } else {
+        print(i, "odd");
+    }
+} end
+
